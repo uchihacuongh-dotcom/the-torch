@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: the-torch-relay
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    envVars:
+      - key: ORIGINS
+        value: https://uchihacuongh-dotcom.github.io

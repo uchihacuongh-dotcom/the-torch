@@ -7,11 +7,16 @@ Game nhiều người chơi cho CLB, thiết kế theo các ban: Leader, Vận h
 - Mèo Nổ (Leader), Poker Texas Hold'em (Tài chính), Vẽ & Đoán (Design), Nối Từ (Content), Cờ Caro (Vận hành), Ma Sói (cả CLB)
 - Nhân vật 3D dựng bằng three.js, sảnh là một thị trấn đi bộ được
 
-## Lưu ý về chơi chung
+## Chơi chung qua internet
 
-Trang này là web tĩnh trên GitHub Pages, không có server. Phần "phòng chung" dùng `shim.js` (BroadcastChannel), nên **chỉ các tab trong cùng một trình duyệt, cùng một máy** thấy nhau. Người ở máy khác vào link sẽ chơi một mình.
+Trang là web tĩnh, nên cần một server relay nhỏ (thư mục , chỉ ~200 KB, một thư viện ) để chuyển tin giữa các máy.
 
-Bản chơi chung qua mạng chạy trên claude.ai (cần capability `room`). Muốn chơi chung qua internet ngoài claude.ai thì cần thêm một server WebSocket thay cho `shim.js`.
+1. Đưa  lên Render (free): New → Blueprint → chọn repo này (đã có ).
+2. Chép địa chỉ dịch vụ, đổi  thành , dán vào : 3. Commit. Ai mở link GitHub Pages cũng thấy nhau và chơi chung.
+
+Chưa cấu hình server thì chỉ các tab cùng trình duyệt thấy nhau. Có thể thử nhanh bằng  trên URL, và tách phòng bằng .
+
+Gói miễn phí của Render sẽ ngủ sau ~15 phút không ai dùng, lần mở đầu có thể chậm 30–60 giây.
 
 ## Chạy trên máy
 
